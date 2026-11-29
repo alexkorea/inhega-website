@@ -908,3 +908,7 @@
 /en/blog/quasi-drug-change-permit-report
 /ja/blog/quasi-drug-change-permit-report
 /zh/blog/quasi-drug-change-permit-report
+/blog/health-functional-food-business-types
+/en/blog/health-functional-food-business-types
+/ja/blog/health-functional-food-business-types
+/zh/blog/health-functional-food-business-types
