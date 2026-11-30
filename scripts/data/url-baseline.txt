@@ -912,3 +912,7 @@
 /en/blog/health-functional-food-business-types
 /ja/blog/health-functional-food-business-types
 /zh/blog/health-functional-food-business-types
+/blog/location-based-service-operator-duties
+/en/blog/location-based-service-operator-duties
+/ja/blog/location-based-service-operator-duties
+/zh/blog/location-based-service-operator-duties
