@@ -10787,6 +10787,127 @@ const blogData: BlogI18n[] = [
 
 <div class="cta-block"><h3>申告後の運営義務を点検しましょう</h3><p>アプリの位置機能と約款・同意画面を見せていただければ、YouSun Administrative Agencyが抜けている義務を洗い出します。電話 02-325-8222、平日 09:30~17:30 KST。</p><a href="/ja/contact?utm_source=blog&utm_medium=cta&utm_campaign=location-based-service-operator-duties">相談を申し込む</a></div>
 <p class="author-block">YouSun Administrative Agency（代表行政士 Jung Yu-sun）</p>`
+  },
+  // ── nonprofit-officer-articles-change (inhega-daily 2026-12-01) ──
+  {
+    slug: 'nonprofit-officer-articles-change',
+    locale: 'en',
+    title: 'Changing Officers of a Korean Incorporated Association — Directors, Articles and Office Moves',
+    metaTitle: 'Korean Incorporated Association: Officer and Articles Changes',
+    metaDescription: 'A Korean association must register a director change within 3 weeks; amending its articles needs two-thirds member consent and a ministry permit.',
+    category: 'Corporate Formation',
+    excerpt: 'Directors of a Korean nonprofit incorporated association are registered items, so a change must be registered within 3 weeks. Amended articles take effect only with the competent ministry\'s permit, and moving the main office requires a relocation registration. Auditors are not registered.',
+    content: `<div class="toc"><p>Contents</p><ol><li>What changes and which procedure</li><li>Amending the articles: steps and documents</li><li>How we help</li><li>FAQ</li></ol></div>
+<p><strong>The names and addresses of directors of a Korean incorporated association are registered, so when a director changes, a change registration is due within 3 weeks. Amending the articles requires consent of at least two-thirds of all members and the competent ministry's permit, and registration of permit-dependent items runs 3 weeks from the day the permit arrives.</strong> Each ministry has its own supervision rule, and some add reporting steps that the common rules do not have.</p>
+<p>For drafting the articles, see <a href="/en/blog/nonprofit-corporation-articles-and-approval-guide">articles of association and permit guide</a>, and for dissolution, see <a href="/en/blog/nonprofit-dissolution-liquidation-procedure">association dissolution and liquidation</a>.</p>
+
+<h2>What changes and which procedure</h2>
+<table><thead><tr><th>Change</th><th>Ministry procedure</th><th>Registration</th></tr></thead><tbody>
+<tr><td>Replacing or adding directors</td><td>Follow the election procedure in the articles. The common rules have no permit or report, but the Board of Audit and Inspection rule, for example, requires reporting and approval.</td><td>Change registration within 3 weeks; directors' resident registration numbers are registered, and addresses are omitted for directors without representative authority.</td></tr>
+<tr><td>Replacing an auditor</td><td>Elected under the articles or by the general meeting.</td><td>Auditors are not registered items.</td></tr>
+<tr><td>Amending the articles</td><td>Two-thirds consent, then a permit application</td><td>If registered items change, register within 3 weeks of the permit's arrival.</td></tr>
+<tr><td>Moving the main office</td><td>If the location stated in the articles changes, obtain the amendment permit first.</td><td>Relocation registration within 3 weeks at the old or new location.</td></tr>
+<tr><td>Opening a branch office</td><td>As provided in the articles.</td><td>Register at the main office location within 3 weeks.</td></tr>
+</tbody></table>
+<p>A change registration application includes documents proving the change and, for permit-dependent items, the permit or a certified copy. Registered items other than incorporation cannot be asserted against third parties until registered, so register a new director before he or she signs contracts. A limit on representation, such as only the chair representing the association, must also be registered.</p>
+<p>If all directors leave without successors, the court may appoint a temporary director at the request of an interested party or a prosecutor, so hold the election meeting before terms expire.</p>
+
+<h2>Amending the articles: steps and documents</h2>
+<ol><li>Convene the general meeting as the articles provide.</li><li>Resolve the amendment with two-thirds of all members, or the number the articles set.</li><li>File the permit application with a statement of reasons, the amended articles with an old and new comparison, and the meeting minutes.</li><li>If the amendment concerns disposal of basic property, add the reasons, a list of the property and the method of disposal.</li><li>After the permit, check whether registered items changed and apply for change registration.</li></ol>
+<p>Review periods differ by ministry. Many rules, such as the Ministry of the Interior and Safety rule, set 10 days, while others set none. The amended articles have no effect before the permit, so schedule activities and appointments that rely on them afterwards.</p>
+
+<h2>How we help</h2>
+<p>YouSun Administrative Agency checks meeting and quorum requirements, prepares the comparison table and statement of reasons, files the amendment permit under the right ministry rule and tracks the registration deadline. See <a href="/en/services/nonprofit">our nonprofit association service</a>.</p>
+
+<div class="faq-section"><h2>FAQ</h2>
+<div class="faq-item"><p class="faq-q">Q. Does a director change need a ministry permit?</p><p class="faq-a">A. Most common rules have no permit for director changes; registration is the key step. Some ministries require reporting and approval, so check the specific rule.</p></div>
+<div class="faq-item"><p class="faq-q">Q. What if the registration deadline is missed?</p><p class="faq-a">A. The Civil Act makes directors, auditors and liquidators who neglect registration subject to an administrative fine. Start preparing right after the resolution.</p></div>
+<div class="faq-item"><p class="faq-q">Q. Does a move to another building in the same city need registration?</p><p class="faq-a">A. A change in the main office location requires relocation registration. If it stays within the location stated in the articles, no amendment permit is needed.</p></div>
+<div class="faq-item"><p class="faq-q">Q. Can the articles change the voting threshold?</p><p class="faq-a">A. Yes. Two-thirds is the default, but a different number in the articles prevails.</p></div>
+</div>
+
+<div class="cta-block"><h3>Check the deadlines before you resolve</h3><p>Tell us which officers, clauses or address will change and your ministry, and YouSun Administrative Agency will map the permit and registration steps. Call 02-325-8222, weekdays 09:30~17:30 KST.</p><a href="/en/contact?utm_source=blog&utm_medium=cta&utm_campaign=nonprofit-officer-articles-change">Request a consultation</a></div>
+<p class="author-block">YouSun Administrative Agency (Chief Administrative Agent Jung Yu-sun)</p>`
+  },
+  {
+    slug: 'nonprofit-officer-articles-change',
+    locale: 'zh',
+    title: '韩国社团法人变更高管 — 理事更换、章程变更、事务所迁移的程序与登记期限',
+    metaTitle: '韩国社团法人高管变更 — 理事变更登记与章程变更许可',
+    metaDescription: '韩国社团法人的理事属于登记事项，更换后须在3周内办理变更登记；变更章程须经全体社员三分之二以上同意并取得主管机关许可。本文整理事务所迁移、监事更换的程序与材料。',
+    category: '法人设立',
+    excerpt: '韩国非营利社团法人的理事是登记事项，更换后须在3周内办理变更登记。章程变更须取得主管机关许可才生效，迁移主事务所须办理迁移登记，监事更换则无须登记。',
+    content: `<div class="toc"><p>目录</p><ol><li>变更事项与对应程序</li><li>章程变更许可的申请步骤与材料</li><li>我们可以协助的范围</li><li>常见问题</li></ol></div>
+<p><strong>韩国社团法人理事的姓名和住址属于登记事项，理事更换后须在3周内办理变更登记。变更章程须经全体社员3分之2以上同意并取得主管机关许可方能生效，需要许可的登记事项自许可书送达之日起3周内登记。</strong>非营利法人设立和监督规则由各部门分别制定，部分主管机关另设了通用规则中没有的报告程序。</p>
+<p>章程起草见<a href="/zh/blog/nonprofit-corporation-articles-and-approval-guide">社团法人章程与设立许可</a>，解散见<a href="/zh/blog/nonprofit-dissolution-liquidation-procedure">社团法人解散与清算</a>。</p>
+
+<h2>变更事项与对应程序</h2>
+<table><thead><tr><th>变更事项</th><th>主管机关程序</th><th>登记</th></tr></thead><tbody>
+<tr><td>理事更换或增加</td><td>按章程规定的选任程序（社员大会决议等）。通用规则无许可或申报，但如监察院所管规则要求报告并取得批准。</td><td>3周内变更登记；理事一并登记居民登录号码，无代表权的理事不登记住址。</td></tr>
+<tr><td>监事更换</td><td>按章程或社员大会决议选任。</td><td>监事不是登记事项。</td></tr>
+<tr><td>章程变更</td><td>经三分之二以上同意后申请章程变更许可</td><td>登记事项变化的，自许可书送达之日起3周内变更登记。</td></tr>
+<tr><td>主事务所迁移</td><td>章程记载的所在地变化的，先取得章程变更许可。</td><td>在原所在地或新所在地3周内办理迁移登记。</td></tr>
+<tr><td>设立分事务所</td><td>按章程规定。</td><td>在主事务所所在地3周内登记。</td></tr>
+</tbody></table>
+<p>变更登记申请须附证明变更的书面材料；需主管机关许可的事项，还须附许可书或其认证副本。除设立登记外的登记事项，未登记前不能对抗第三人，因此新理事代表法人签约前应完成登记。若章程规定仅由理事长代表法人，该代表权限制也须登记。</p>
+<p>若理事全部离任而未选出继任者，法院可依利害关系人或检察官的请求选任临时理事，因此应在任期届满前召开选任大会。</p>
+
+<h2>章程变更许可的申请步骤与材料</h2>
+<ol><li>按章程规定召集社员大会。</li><li>以全体社员三分之二以上（章程另有规定的从其规定）同意作出变更决议。</li><li>向主管机关提交章程变更许可申请书，附变更理由书、附新旧对照表的修订章程、相关会议记录。</li><li>因处分基本财产而变更的，另附处分理由、处分财产目录和处分方法。</li><li>取得许可后确认登记事项是否变化，向登记所申请变更登记。</li></ol>
+<p>审查期限因部门规则而异，许多规则如行政安全部所管规则规定10日内审查，也有未规定期限的。许可前章程不生效，依据新章程的事业或高管选任应安排在许可之后。</p>
+
+<h2>我们可以协助的范围</h2>
+<p>YouSun Administrative Agency负责检查大会召集和决议要件，制作章程新旧对照表和变更理由书，按相应部门规则申请章程变更许可，并管理许可后的变更登记期限。详见<a href="/zh/services/nonprofit">非营利社团法人服务</a>。</p>
+
+<div class="faq-section"><h2>常见问题</h2>
+<div class="faq-item"><p class="faq-q">Q. 更换理事需要主管机关许可吗？</p><p class="faq-a">A. 多数部门的通用规则没有针对理事更换的许可程序，关键是登记；但有的规则要求报告和批准，请先确认相应规则。</p></div>
+<div class="faq-item"><p class="faq-q">Q. 超过登记期限会怎样？</p><p class="faq-a">A. 民法规定怠于登记的理事、监事、清算人为罚款对象。期限从选任或许可书送达时起算，决议后应立即准备。</p></div>
+<div class="faq-item"><p class="faq-q">Q. 在同一城市内搬到另一栋楼也要登记吗？</p><p class="faq-a">A. 主事务所所在地变化即属迁移登记对象；在章程记载的所在地范围内移动的，无须章程变更许可，只办登记。</p></div>
+<div class="faq-item"><p class="faq-q">Q. 章程可以改变决议人数吗？</p><p class="faq-a">A. 可以。民法以三分之二为原则，章程另有规定的从其规定。</p></div>
+</div>
+
+<div class="cta-block"><h3>决议前先确认期限</h3><p>告诉我们拟变更的高管、章程条款或事务所地址以及主管机关，YouSun Administrative Agency为你整理许可与登记的顺序和材料。电话 02-325-8222，工作日 09:30~17:30 KST。</p><a href="/zh/contact?utm_source=blog&utm_medium=cta&utm_campaign=nonprofit-officer-articles-change">申请咨询</a></div>
+<p class="author-block">YouSun Administrative Agency（代表行政士 Jung Yu-sun）</p>`
+  },
+  {
+    slug: 'nonprofit-officer-articles-change',
+    locale: 'ja',
+    title: '韓国の社団法人の役員変更 — 理事交代・定款変更・事務所移転の手続と登記期限',
+    metaTitle: '韓国の社団法人の役員変更 — 理事の変更登記と定款変更許可',
+    metaDescription: '韓国の社団法人の理事は登記事項のため、交代したら3週間以内に変更登記が必要です。定款変更には総社員の3分の2以上の同意と主務官庁の許可が要ります。事務所移転や監事交代の手続も解説します。',
+    category: '法人設立',
+    excerpt: '韓国の非営利社団法人の理事は登記事項で、交代したら3週間以内に変更登記をします。定款変更は主務官庁の許可を受けて初めて効力が生じ、主たる事務所を移せば移転登記が必要です。監事の交代は登記の対象ではありません。',
+    content: `<div class="toc"><p>目次</p><ol><li>何が変わるとどの手続か</li><li>定款変更許可の申請手順と書類</li><li>サポートの範囲</li><li>よくある質問</li></ol></div>
+<p><strong>韓国の社団法人の理事の氏名・住所は登記事項のため、理事が代われば3週間以内に変更登記をしなければなりません。定款を変えるには総社員の3分の2以上の同意を得て主務官庁の許可を受けて初めて効力が生じ、許可が必要な登記事項は許可書が届いた日から3週間以内に登記します。</strong>非営利法人の設立・監督規則は省庁ごとに別にあり、共通の規則にない報告手続を置く主務官庁もあります。</p>
+<p>定款の作り方は<a href="/ja/blog/nonprofit-corporation-articles-and-approval-guide">社団法人の定款と設立許可</a>、解散は<a href="/ja/blog/nonprofit-dissolution-liquidation-procedure">社団法人の解散と清算</a>をご覧ください。</p>
+
+<h2>何が変わるとどの手続か</h2>
+<table><thead><tr><th>変わるもの</th><th>主務官庁の手続</th><th>登記</th></tr></thead><tbody>
+<tr><td>理事の交代・追加</td><td>定款が定める選任手続（総会決議など）を経ます。共通の規則に許可・届出はありませんが、監査院所管の規則のように交代選任の報告と承認を求めるところもあります。</td><td>3週間以内に変更登記。理事は住民登録番号も登記し、代表権のない理事は住所を記載しません。</td></tr>
+<tr><td>監事の交代</td><td>定款・総会決議で選任します。</td><td>監事は登記事項ではありません。</td></tr>
+<tr><td>定款変更</td><td>総社員の3分の2以上の同意の後、定款変更許可を申請</td><td>登記事項が変われば許可書の到着日から3週間以内に変更登記</td></tr>
+<tr><td>主たる事務所の移転</td><td>定款に記載した所在地が変わるなら定款変更許可が先です。</td><td>旧所在地または新所在地で3週間以内に移転登記</td></tr>
+<tr><td>従たる事務所の設置</td><td>定款の規定によります。</td><td>主たる事務所の所在地で3週間以内に登記</td></tr>
+</tbody></table>
+<p>変更登記の申請書には変更を証明する書面を添え、定款変更のように主務官庁の許可が必要な事項は許可書またはその認証謄本も添付します。設立登記以外の登記事項は登記後でなければ第三者に対抗できないため、新しい理事が法人を代表して契約する前に登記を済ませておくのが安全です。理事長だけが代表すると定款で定めたなら、その代表権の制限も登記が必要です。</p>
+<p>後任を決めないまま理事が全員退任すると、利害関係人や検察官の請求により裁判所が臨時理事を選任することになるため、任期満了前に選任の総会を開いておきましょう。</p>
+
+<h2>定款変更許可の申請手順と書類</h2>
+<ol><li>定款の定める方法で総会を招集します。</li><li>総社員の3分の2以上（定款に別の定数があればその定数）の同意で変更を決議します。</li><li>定款変更許可申請書に変更理由書、新旧対照表を付けた改正定款、関係する総会または理事会の議事録を添えて主務官庁に提出します。</li><li>基本財産の処分に伴う変更なら、処分理由・処分財産の目録・処分方法を記した書類を加えます。</li><li>許可書を受けたら登記事項の変更の有無を確認し、登記所に変更登記を申請します。</li></ol>
+<p>審査期間は省庁の規則ごとに異なり、行政安全部所管の規則のように10日以内とするものが多い一方、期間を定めない規則もあります。許可前の定款は効力がないため、新しい定款に基づく事業や役員選任は許可の後に予定してください。</p>
+
+<h2>サポートの範囲</h2>
+<p>YouSun Administrative Agencyは、総会招集と決議要件の点検、定款の新旧対照表と変更理由書の作成、該当省庁の規則に沿った定款変更許可の申請、許可後の変更登記の期限管理まで行います。詳しくは<a href="/ja/services/nonprofit">非営利社団法人サービス</a>をご覧ください。</p>
+
+<div class="faq-section"><h2>よくある質問</h2>
+<div class="faq-item"><p class="faq-q">Q. 理事が代わると主務官庁の許可も必要ですか。</p><p class="faq-a">A. 多くの省庁の共通の規則には理事変更の許可手続はなく、登記が中心です。ただし報告・承認を定める規則もあるため、先に確認してください。</p></div>
+<div class="faq-item"><p class="faq-q">Q. 登記期限を過ぎるとどうなりますか。</p><p class="faq-a">A. 民法は登記を怠った理事・監事・清算人を過料の対象としています。期限は選任や許可書の到着から数えるため、決議後すぐに準備するのが良いでしょう。</p></div>
+<div class="faq-item"><p class="faq-q">Q. 同じ市内で別の建物に移るだけでも登記しますか。</p><p class="faq-a">A. 主たる事務所の所在地が変われば移転登記の対象です。定款に記載した所在地の範囲内なら定款変更許可は不要で、登記だけで足ります。</p></div>
+<div class="faq-item"><p class="faq-q">Q. 定款で決議の定数を変えられますか。</p><p class="faq-a">A. はい。民法は3分の2以上を原則としつつ、定款に別の定数があればそれに従います。</p></div>
+</div>
+
+<div class="cta-block"><h3>決議の前に期限を確認しましょう</h3><p>変わる役員・定款条項・事務所の住所と主務官庁をお知らせいただければ、YouSun Administrative Agencyが必要な許可と登記の順序、書類を整理します。電話 02-325-8222、平日 09:30~17:30 KST。</p><a href="/ja/contact?utm_source=blog&utm_medium=cta&utm_campaign=nonprofit-officer-articles-change">相談を申し込む</a></div>
+<p class="author-block">YouSun Administrative Agency（代表行政士 Jung Yu-sun）</p>`
   }
 ]
 

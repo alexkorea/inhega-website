@@ -916,3 +916,7 @@
 /en/blog/location-based-service-operator-duties
 /ja/blog/location-based-service-operator-duties
 /zh/blog/location-based-service-operator-duties
+/blog/nonprofit-officer-articles-change
+/en/blog/nonprofit-officer-articles-change
+/ja/blog/nonprofit-officer-articles-change
+/zh/blog/nonprofit-officer-articles-change
