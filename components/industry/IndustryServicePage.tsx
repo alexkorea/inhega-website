@@ -223,6 +223,19 @@ export default function IndustryServicePage({ page }: { page: IndustryPage }) {
                       {summary.map((s) => <li key={s}>{s}</li>)}
                     </ul>
                   </div>
+                  {page.keyTable && (
+                    <div id="svc-key-table">
+                      <h2>{page.keyTable.heading}</h2>
+                      <div style={{ overflowX: 'auto' }}>
+                        <table>
+                          <thead><tr><th scope="col">{page.keyTable.head[0]}</th><th scope="col">{page.keyTable.head[1]}</th></tr></thead>
+                          <tbody>
+                            {page.keyTable.rows.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  )}
                   {sections.map((s) => {
                     // QA1102 B-7: 서류·절차 절은 체크리스트·단계 카드로(lib/industry-cards, 원고 문장 그대로). 없으면 원래 글.
                     const cards = lang === 'ko' ? INDUSTRY_CARDS[slug] : undefined

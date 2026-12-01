@@ -36,6 +36,8 @@ export interface IndustryPage {
   metaDescription?: string
   summaryLabel: string
   summary: string[]
+  /** INHE-JA-AI-1202: 요약 아래 요건·서류·처리기간 표(선택). 있는 원고만 그린다. */
+  keyTable?: { heading: string; head: [string, string]; rows: [string, string][] }
   sections: { h2: string; body: string }[]
   faqHeading: string
   faq: { q: string; a: string }[]

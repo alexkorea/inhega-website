@@ -12,6 +12,8 @@ import styles from '@/app/services-slug.module.css'
 import { FocusPillarTop, FocusPillarRelated, FocusPillarGlossary } from '@/components/services/FocusPillar'
 import { getPillarView, getPillarMeta, situationQuestions, pillarServiceJsonLd, pillarGlossaryJsonLd } from '@/lib/focus-pillar-view'
 import { pullLawRefsCjk } from '@/lib/law-refs'
+import AgencyAnswer from '@/components/home/AgencyAnswer'
+import { getAgencyAnswer, agencyFaqEntities } from '@/lib/agency-answers'
 
 export async function generateStaticParams() {
   // 번역본이 없는 KO 전용 서비스는 이 로케일에 페이지가 없다 — 프리렌더 대상에서 제외한다.
@@ -81,9 +83,12 @@ export default async function JaServicePage({ params }: { params: Promise<{ slug
   const pillar = getPillarView('ja', slug)
   const meta = getPillarMeta('ja', slug)
   const sitQs = pillar ? situationQuestions(pillar) : []
+  // INHE-JA-AI-1202: 설립 대행 직답 블록이 있는 쪽(지금은 nonprofit)은 그 FAQ 도 같은 FAQPage 하나에.
+  const agency = getAgencyAnswer('ja', slug)
   const faqEntities = [
     ...(faqs ?? []).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
     ...sitQs,
+    ...(agency ? agencyFaqEntities(agency) : []),
   ]
   const faqJsonLd = faqEntities.length > 0 ? {
     '@context': 'https://schema.org',
@@ -149,6 +154,7 @@ export default async function JaServicePage({ params }: { params: Promise<{ slug
             <div className={styles.contentGrid}>
               <div>
                 <FocusPillarTop slug={slug} locale="ja" />
+                {agency && <AgencyAnswer a={agency} variant="inline" />}
                 {steps && (
                   <section className="fade-up" style={{ marginBottom: 'var(--block-gap)' }}>
                     <div style={{ marginBottom: '2rem' }}>

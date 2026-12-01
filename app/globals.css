@@ -624,6 +624,12 @@ input, textarea, select {
 .svc-overview-content strong { color: var(--navy); }
 .svc-overview-content img { max-width: 100%; height: auto; }
 .svc-overview-content table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+/* INHE-JA-AI-1202 요건·서류·처리기간 표(원고 keyTable 이 있는 쪽만) */
+#svc-key-table table { display: table; width: 100%; border-collapse: collapse; background: var(--white); font-size: 0.9375rem; margin-bottom: 1rem; }
+#svc-key-table th, #svc-key-table td { border: 1px solid var(--border); padding: 0.625rem 0.75rem; text-align: left; vertical-align: top; line-height: 1.7; }
+#svc-key-table thead th { background: var(--navy); color: #fff; }
+#svc-key-table tbody th { background: var(--cream); color: var(--charcoal); white-space: nowrap; font-weight: 700; }
+@media (max-width: 480px) { #svc-key-table tbody th { white-space: normal; min-width: 5.5em; } }
 .svc-toc { background: #FDF1EA; border-left: 4px solid var(--navy); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 1.25rem; }
 .svc-toc-title { font-weight: 700; color: var(--navy); margin-bottom: 0.75rem; font-size: 0.9375rem; }
 /* [보류] — 두 원문의 수치가 충돌해 보스 확정 전까지 비워 둔 문단 */
