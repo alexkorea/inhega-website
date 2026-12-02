@@ -10946,6 +10946,175 @@ const blogData: BlogI18n[] = [
 
 <div class="cta-block"><h3>決議の前に期限を確認しましょう</h3><p>変わる役員・定款条項・事務所の住所と主務官庁をお知らせいただければ、YouSun Administrative Agencyが必要な許可と登記の順序、書類を整理します。電話 02-325-8222、平日 09:30~17:30 KST。</p><a href="/ja/contact?utm_source=blog&utm_medium=cta&utm_campaign=nonprofit-officer-articles-change">相談を申し込む</a></div>
 <p class="author-block">YouSun Administrative Agency（代表行政士 Jung Yu-sun）</p>`
+  },
+  // ── cosmetics-functional-review-vs-report (inhega-daily 2026-12-02) ──
+  {
+    slug: 'cosmetics-functional-review-vs-report',
+    locale: 'en',
+    title: 'Functional Cosmetics Review vs Report in Korea — Which Route Applies',
+    metaTitle: 'Functional Cosmetics Review or Report in Korea — Scope and Data',
+    metaDescription: 'Functional cosmetics in Korea need a review or a report per product. Learn which applies, what data is needed or waived, and the labelling steps before sale.',
+    category: 'Cosmetics',
+    excerpt: 'To sell a functional cosmetic in Korea, each product must either pass review by the MFDS evaluation institute or be reported. If the active ingredients, claims, directions and test methods match a listed product or one already reviewed, a report is enough; otherwise a full review with safety and efficacy data applies.',
+    content: `<div class="toc"><p>Contents</p><ol><li>Review vs report</li><li>Three cases where a report is enough</li><li>Review data and waivers</li><li>After review or report</li><li>FAQ</li></ol></div>
+<p><strong>Manufacturers, registered responsible distributors and research institutes that want to sell a product as a functional cosmetic in Korea must, product by product, obtain a review from the National Institute of Food and Drug Safety Evaluation or submit a report. If the type and amount of active ingredients, claims, directions and test methods match a listed product or one already reviewed, a report is enough; otherwise a review with safety and efficacy data is required.</strong> Functional cosmetics cover 11 categories, including whitening, wrinkle care, sun protection, hair colour, hair removal, hair loss relief, acne-prone skin, skin barrier repair and stretch marks.</p>
+<p>For borderline products, see <a href="/en/blog/quasi-drug-vs-cosmetics-classification">quasi-drug or cosmetic</a>.</p>
+
+<h2>Review vs report</h2>
+<table><thead><tr><th>Item</th><th>Review</th><th>Report</th></tr></thead><tbody>
+<tr><td>Applies to</td><td>Functional cosmetics that do not match a listed or reviewed product</td><td>Products matching a listed or reviewed product in all required points</td></tr>
+<tr><td>Submission</td><td>Review application with origin, safety, efficacy and test method data</td><td>Report form for products exempt from review (name, claims, directions, actives)</td></tr>
+<tr><td>Outcome</td><td>Entered in the review register and a result notice issued; the form shows 60 days</td><td>Entered in the report register after the requirements are checked</td></tr>
+</tbody></table>
+
+<h2>Three cases where a report is enough</h2>
+<ol>
+<li>The actives, claims, directions and test methods match a product listed by the MFDS.</li>
+<li>The same responsible distributor (or the same manufacturer that designed and produced it, or the same institute) already had a product reviewed, and the actives, claims, test methods, directions and formulation type are all the same.</li>
+<li>A reviewed sunscreen combined with listed whitening or anti-wrinkle actives, with everything else the same.</li>
+</ol>
+<p>In the second case, whitening, wrinkle, hair loss, acne, skin barrier and stretch mark products qualify only if the reviewed product proved efficacy against a control. For sunscreens, a measured SPF within minus 20 percent counts as the same claim, and for some categories solutions, lotions and creams count as one formulation type. A matching formula reviewed by another company does not qualify.</p>
+
+<h2>Review data and waivers</h2>
+<p>A review normally needs safety data such as single-dose toxicity, primary skin irritation, eye irritation, sensitisation, phototoxicity and human patch tests, and efficacy data such as efficacy and human application tests. Some data may be waived:</p>
+<ul>
+<li>Products made with ingredients in the official functional cosmetics standards, the International Cosmetic Ingredient Dictionary (ICID) or the food standards: safety data waived, unless human tests raise safety concerns.</li>
+<li>Submitting human application data can waive efficacy test data, but that ingredient's effect cannot then be claimed.</li>
+<li>Products using listed actives and amounts: origin, safety and efficacy data waived.</li>
+<li>Sunscreens of SPF 10 or less: SPF data waived.</li>
+</ul>
+
+<h2>After review or report</h2>
+<p>A functional cosmetic without a review or report cannot be sold, or imported, stored or displayed for sale. Batches made for the review under GMP count as made after the review once the result is notified as suitable, up to 3 batches by batch number. Then:</p>
+<ol>
+<li>Manufacture or import with the reviewed or reported ingredients and amounts.</li>
+<li>Label the product with the functional cosmetic wording or mark and the reviewed claims and directions; hair loss, acne, skin barrier and stretch mark products also need the statement that they are not medicines for preventing or treating disease.</li>
+<li>Report the ingredient list before distribution.</li>
+<li>Keep advertising consistent with the review result and avoid medicinal claims.</li>
+<li>File a change review or a new report if reviewed or reported details change.</li>
+</ol>
+<p>YouSun Administrative Agency decides the route from your formula and claims and prepares the review application or report and the distributor paperwork. See <a href="/en/services/functional-cosmetics">our functional cosmetics service</a> and <a href="/en/services/cosmetics">responsible distributor registration</a>.</p>
+
+<div class="faq-section"><h2>FAQ</h2>
+<div class="faq-item"><p class="faq-q">Q. Can we use overseas test data for an imported product?</p><p class="faq-a">A. Efficacy data submitted to and evaluated by the government of the country of development, or published in journals in the Science Citation Index, can be used. Foreign data is filed with a Korean summary and the original. Human patch tests must be run by a university or specialist research institute in Korea or abroad.</p></div>
+<div class="faq-item"><p class="faq-q">Q. Can we use the same product name as a reviewed product?</p><p class="faq-a">A. No. Where several distributors import the same product from one plant, each adds its own name to tell them apart.</p></div>
+<div class="faq-item"><p class="faq-q">Q. Can we get a review before registering as a responsible distributor?</p><p class="faq-a">A. Reviews and reports are open to manufacturers, registered responsible distributors and research institutes, so an importer should register first.</p></div>
+</div>
+
+<div class="cta-block"><h3>Find out first: review or report?</h3><p>Send the formula and the claims you want to make, and YouSun Administrative Agency will set out the route, the documents and the labelling checks before sale. Call 02-325-8222, weekdays 09:30~17:30 KST.</p><a href="/en/contact?utm_source=blog&utm_medium=cta&utm_campaign=cosmetics-functional-review-vs-report">Request a consultation</a></div>
+<p class="author-block">YouSun Administrative Agency (Chief Administrative Agent Jung Yu-sun)</p>`
+  },
+  {
+    slug: 'cosmetics-functional-review-vs-report',
+    locale: 'zh',
+    title: '韩国功能性化妆品审查与报告的区别 — 我的产品走哪条路',
+    metaTitle: '韩国功能性化妆品审查与报告 — 对象区分·提交资料·销售流程',
+    metaDescription: '韩国功能性化妆品须按品目接受审查或提交报告。与告示品目或已审查品目相同的提交报告，否则须附安全性·有效性资料接受审查。本文说明对象区分、资料豁免和销售前的标示流程。',
+    category: '化妆品',
+    excerpt: '在韩国以功能性化妆品名义销售，须按品目接受食品医药品安全评价院长的审查或提交报告。功效成分、功效、用法用量、标准及试验方法与告示品目或已审查品目相同的提交报告，否则接受审查。',
+    content: `<div class="toc"><p>目录</p><ol><li>审查与报告有何不同</li><li>只需报告的三种情形</li><li>审查资料与豁免范围</li><li>审查·报告后的销售流程</li><li>常见问题</li></ol></div>
+<p><strong>希望以功能性化妆品名义销售的化妆品制造业者、已登记的化妆品责任销售业者及研究机构等，须按品目接受食品医药品安全评价院长的审查或提交报告。功效成分的种类和含量、功效、用法用量、标准及试验方法与告示品目或已审查品目相同的，提交报告即可；否则须附安全性和有效性资料接受审查。</strong>功能性化妆品的范围限定为美白、改善皱纹、防晒、改变发色、脱毛、缓解脱发、缓解痤疮性皮肤、恢复皮肤屏障、淡化妊娠纹红线等11类。</p>
+<p>与医药外品的界限见<a href="/zh/blog/quasi-drug-vs-cosmetics-classification">医药外品与化妆品的区分</a>。</p>
+
+<h2>审查与报告有何不同</h2>
+<table><thead><tr><th>项目</th><th>审查</th><th>报告</th></tr></thead><tbody>
+<tr><td>对象</td><td>与告示品目、已审查品目不同的功能性化妆品</td><td>在规定事项上与告示品目或已审查品目完全相同的产品</td></tr>
+<tr><td>提交文件</td><td>功能性化妆品审查委托书及来源·开发经过、安全性、有效性、标准及试验方法资料</td><td>审查豁免品目报告书（产品名、功效、用法用量、功效原料等）</td></tr>
+<tr><td>结果</td><td>登记审查台账并发放审查结果通知书，表格所列处理期限60日</td><td>确认要件后登记报告台账</td></tr>
+</tbody></table>
+
+<h2>只需报告的三种情形</h2>
+<ol>
+<li>功效成分、功效、用法用量、标准及试验方法与食品药品安全处长告示的品目相同。</li>
+<li>同一责任销售业者（或自行设计·开发·生产的同一制造业者、同一研究机构）已获审查的品目，与本品的功效原料种类·规格·含量、功效、标准及试验方法、用法用量、剂型全部相同。</li>
+<li>已审查的防晒品目成分与告示的美白·改善皱纹成分混合，其他事项全部相同。</li>
+</ol>
+<p>第二种情形中，美白、改善皱纹以及脱发、痤疮、皮肤屏障、妊娠纹类，仅限已审查品目通过对照组比较实验证明功效的情形。防晒产品的防晒指数测定值在负20%以内视为同一功效；部分类型将液剂、乳液剂、霜剂视为同一剂型。仅因配方与其他公司已审查的品目相同，并不能走报告路径。</p>
+
+<h2>审查资料与豁免范围</h2>
+<p>审查通常需要单次给药毒性、初次皮肤刺激、眼黏膜刺激、皮肤致敏、光毒性、人体斑贴试验等安全性资料，以及功效试验、人体应用试验等有效性资料。下列情形可豁免部分资料：</p>
+<ul>
+<li>使用功能性化妆品标准及试验方法、国际化妆品原料集（ICID）、食品标准及规格所定原料的产品，豁免安全性资料（人体试验显示安全隐患的除外）。</li>
+<li>提交人体应用试验资料可豁免功效试验资料，但该成分的功效不得标示。</li>
+<li>使用告示成分·含量的品目，豁免来源、安全性、有效性资料。</li>
+<li>防晒指数10以下的产品，豁免防晒指数设定依据资料。</li>
+</ul>
+
+<h2>审查·报告后的销售流程</h2>
+<p>未经审查或未提交报告的功能性化妆品，不得销售，也不得为销售而进口、保管、陈列。为审查而制造的产品按优良化妆品制造管理标准生产且结果通知为合格的，按制造编号最多3个制造单位视为审查后制造。之后的顺序如下：</p>
+<ol>
+<li>按审查·报告的原料和含量制造或进口。</li>
+<li>包装上标示"功能性化妆品"字样或图案以及审查·报告的功效和用法用量；脱发、痤疮、皮肤屏障、妊娠纹类还须写明"并非用于预防和治疗疾病的医药品"。</li>
+<li>流通销售前报告原料目录。</li>
+<li>广告不得与审查结果不符，也不得使人误认为医药品。</li>
+<li>审查·报告事项变更的，重新办理变更审查或报告。</li>
+</ol>
+<p>YouSun Administrative Agency根据配方和功效文案判断走审查还是报告，并制作提交审查委托书、报告书及责任销售业文件。详见<a href="/zh/services/functional-cosmetics">功能性化妆品审查·报告服务</a>和<a href="/zh/services/cosmetics">化妆品责任销售业登记</a>。</p>
+
+<div class="faq-section"><h2>常见问题</h2>
+<div class="faq-item"><p class="faq-q">Q. 进口产品可以直接使用海外试验资料吗？</p><p class="faq-a">A. 已提交开发国政府并经评价的功效试验资料，或刊登于科学引文索引收录期刊的资料可以使用；外国资料须同时提交韩文摘要和原件。人体斑贴试验须由国内外大学或专业研究机构实施。</p></div>
+<div class="faq-item"><p class="faq-q">Q. 可以使用与已审查产品相同的产品名吗？</p><p class="faq-a">A. 不可以。多家责任销售业者进口同一工厂的同一产品时，须并列标注各自的业者名加以区分。</p></div>
+<div class="faq-item"><p class="faq-q">Q. 登记责任销售业之前可以先申请审查吗？</p><p class="faq-a">A. 可申请审查·报告的是制造业者、已登记的责任销售业者及研究机构等，进口销售的公司应先完成登记。</p></div>
+</div>
+
+<div class="cta-block"><h3>先确认是审查还是报告</h3><p>发送配方表和拟标示的功效文案，YouSun Administrative Agency为你整理路径、所需文件和销售前的标示检查顺序。电话 02-325-8222，工作日 09:30~17:30 KST。</p><a href="/zh/contact?utm_source=blog&utm_medium=cta&utm_campaign=cosmetics-functional-review-vs-report">申请咨询</a></div>
+<p class="author-block">YouSun Administrative Agency（代表行政士 Jung Yu-sun）</p>`
+  },
+  {
+    slug: 'cosmetics-functional-review-vs-report',
+    locale: 'ja',
+    title: '韓国の機能性化粧品の審査と報告の違い — 自社製品はどちらで何を出すか',
+    metaTitle: '韓国の機能性化粧品の審査と報告書提出 — 対象区分・提出資料・販売の流れ',
+    metaDescription: '韓国の機能性化粧品は品目ごとに審査を受けるか報告書を提出します。告示品目や審査済み品目と同じなら報告、そうでなければ安全性・有効性資料を備えた審査です。対象区分、資料の免除、販売前の表示の流れを解説します。',
+    category: '化粧品',
+    excerpt: '韓国で機能性化粧品として販売するには、品目ごとに食品医薬品安全評価院長の審査を受けるか報告書を提出します。効能成分、効能・効果、用法・用量、基準及び試験方法が告示品目や審査済み品目と同じなら報告、そうでなければ審査です。',
+    content: `<div class="toc"><p>目次</p><ol><li>審査と報告は何が違うか</li><li>報告で済む三つのケース</li><li>審査資料と免除の範囲</li><li>審査・報告後の販売の流れ</li><li>よくある質問</li></ol></div>
+<p><strong>機能性化粧品として認められて販売しようとする化粧品製造業者・登録した化粧品責任販売業者・研究機関などは、品目ごとに食品医薬品安全評価院長の審査を受けるか報告書を提出する必要があります。効能成分の種類・含有量、効能・効果、用法・用量、基準及び試験方法が告示品目や審査済み品目と同じなら報告、そうでなければ安全性・有効性の資料を備えた審査になります。</strong>機能性化粧品の範囲は、美白、しわ改善、紫外線遮断、毛髪の色の変化、除毛、脱毛症状の緩和、にきび肌の緩和、皮膚バリアの回復、妊娠線の赤い線の緩和など11種類に定められています。</p>
+<p>医薬部外品との境界は<a href="/ja/blog/quasi-drug-vs-cosmetics-classification">医薬部外品と化粧品の区分</a>で扱っています。</p>
+
+<h2>審査と報告は何が違うか</h2>
+<table><thead><tr><th>区分</th><th>審査</th><th>報告</th></tr></thead><tbody>
+<tr><td>対象</td><td>告示品目・審査済み品目と同じでない機能性化粧品</td><td>定められた事項がすべて告示品目または審査済み品目と同じ製品</td></tr>
+<tr><td>提出書類</td><td>機能性化粧品審査依頼書と起源・開発経緯、安全性、有効性、基準及び試験方法の資料</td><td>審査除外品目報告書（製品名、効能・効果、用法・用量、効能原料など）</td></tr>
+<tr><td>結果</td><td>審査台帳に記載し審査結果通知書を発給、様式上の処理期間は60日</td><td>要件を確認したうえで報告台帳に記載</td></tr>
+</tbody></table>
+
+<h2>報告で済む三つのケース</h2>
+<ol>
+<li>効能成分、効能・効果、用法・用量、基準及び試験方法が食品医薬品安全処長の告示した品目と同じ場合</li>
+<li>同じ責任販売業者（または自ら設計・開発・生産した同じ製造業者、同じ研究機関）がすでに審査を受けた品目と、効能原料の種類・規格・含有量、効能・効果、基準及び試験方法、用法・用量、剤形がすべて同じ場合</li>
+<li>審査済みの紫外線遮断品目の成分に、告示された美白・しわ改善成分を混合した品目で、その他の事項がすべて同じ場合</li>
+</ol>
+<p>二つ目のケースでは、美白・しわ改善と脱毛・にきび・皮膚バリア・妊娠線の類型は、審査済み品目が対照群との比較試験で効能を立証している場合に限られます。紫外線遮断製品は遮断指数の測定値がマイナス20%以内なら同じ効能・効果とみなし、一部の類型では液剤・ローション剤・クリーム剤を同じ剤形とみなします。他社が審査を受けた品目と処方が同じというだけでは報告の対象になりません。</p>
+
+<h2>審査資料と免除の範囲</h2>
+<p>審査には単回投与毒性・一次皮膚刺激・眼粘膜刺激・皮膚感作性・光毒性・ヒトパッチテストなどの安全性資料と、効力試験・ヒト適用試験などの有効性資料が基本です。ただし次の場合は一部の資料が免除されます。</p>
+<ul>
+<li>機能性化粧品基準及び試験方法、国際化粧品原料集（ICID）、食品の基準及び規格に定める原料で作った製品は安全性資料を免除（ヒト試験で安全性の懸念がある場合を除く）</li>
+<li>ヒト適用試験資料を出せば効力試験資料を免除できるが、その成分の効能・効果は表示できない</li>
+<li>告示された成分・含有量の品目は起源・安全性・有効性の資料を免除</li>
+<li>紫外線遮断指数10以下の製品は遮断指数設定の資料を免除</li>
+</ul>
+
+<h2>審査・報告後の販売の流れ</h2>
+<p>審査を受けていない、または報告書を出していない機能性化粧品は、販売することも販売目的で輸入・保管・陳列することもできません。審査のために製造した製品は優秀化粧品製造管理基準を守って製造し、結果が適合と通知されれば、製造番号基準で最大3製造単位まで審査後に製造したものとみなされます。その後の順序は次のとおりです。</p>
+<ol>
+<li>審査・報告した原料と含有量のとおりに製造・輸入します。</li>
+<li>包装に「機能性化粧品」の文字または図案、審査・報告した効能・効果と用法・用量を表示し、脱毛・にきび・皮膚バリア・妊娠線の類型は「疾病の予防及び治療のための医薬品ではない」旨の文言を入れます。</li>
+<li>原料リストを流通・販売の前に報告します。</li>
+<li>広告には審査結果と異なる内容や医薬品と誤認される表現を使いません。</li>
+<li>処方・効能など審査・報告事項が変われば、変更審査や報告をやり直します。</li>
+</ol>
+<p>YouSun Administrative Agencyは処方と効能の文言から審査・報告のどちらかを判断し、審査依頼書・報告書と責任販売業の書類の作成・提出を進めます。詳しくは<a href="/ja/services/functional-cosmetics">機能性化粧品の審査・報告サービス</a>と<a href="/ja/services/cosmetics">化粧品責任販売業の登録</a>をご覧ください。</p>
+
+<div class="faq-section"><h2>よくある質問</h2>
+<div class="faq-item"><p class="faq-q">Q. 輸入製品の海外試験資料をそのまま使えますか。</p><p class="faq-a">A. 開発国の政府に提出され評価された効力試験資料や、科学引用索引に収録された学会誌に掲載された資料も認められ、外国の資料は韓国語の要約文と原文をあわせて提出します。ヒトパッチテストは国内外の大学または専門研究機関で実施したものである必要があります。</p></div>
+<div class="faq-item"><p class="faq-q">Q. 他社が審査を受けた製品と同じ名前を使えますか。</p><p class="faq-a">A. 使えません。同じ製造所の製品を複数の責任販売業者が輸入する場合は、責任販売業者名を併記して区別します。</p></div>
+<div class="faq-item"><p class="faq-q">Q. 責任販売業の登録前に審査を受けられますか。</p><p class="faq-a">A. 審査・報告ができるのは製造業者、登録した責任販売業者、大学・研究機関などです。輸入して販売する会社は先に登録を済ませるのが順序です。</p></div>
+</div>
+
+<div class="cta-block"><h3>まず審査か報告かを確認しましょう</h3><p>処方表と表示したい効能の文言をお送りいただければ、YouSun Administrative Agencyが審査・報告の区分、準備書類、販売前の表示チェックの順序を整理します。電話 02-325-8222、平日 09:30~17:30 KST。</p><a href="/ja/contact?utm_source=blog&utm_medium=cta&utm_campaign=cosmetics-functional-review-vs-report">相談を申し込む</a></div>
+<p class="author-block">YouSun Administrative Agency（代表行政士 Jung Yu-sun）</p>`
   }
 ]
 

@@ -920,3 +920,7 @@
 /en/blog/nonprofit-officer-articles-change
 /ja/blog/nonprofit-officer-articles-change
 /zh/blog/nonprofit-officer-articles-change
+/blog/cosmetics-functional-review-vs-report
+/en/blog/cosmetics-functional-review-vs-report
+/ja/blog/cosmetics-functional-review-vs-report
+/zh/blog/cosmetics-functional-review-vs-report
