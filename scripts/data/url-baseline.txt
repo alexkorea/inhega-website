@@ -924,3 +924,7 @@
 /en/blog/cosmetics-functional-review-vs-report
 /ja/blog/cosmetics-functional-review-vs-report
 /zh/blog/cosmetics-functional-review-vs-report
+/blog/cosmetics-ingredient-review-checklist
+/en/blog/cosmetics-ingredient-review-checklist
+/ja/blog/cosmetics-ingredient-review-checklist
+/zh/blog/cosmetics-ingredient-review-checklist

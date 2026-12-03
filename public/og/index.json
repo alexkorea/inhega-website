@@ -12054,6 +12054,24 @@
    "site_name": "inhega.co.kr",
    "generated_at": "2026-11-28T10:03:36.236Z",
    "version": "1.4"
+  },
+  "news/krlaw-292551": {
+   "hash": "7c881700855697089ee1938f1e7be71dc158857c5723e07c13300a1d32c2a6d2",
+   "source": "pexels",
+   "seed": 893993896,
+   "theme": "default",
+   "prompt_subject": "seoul city skyline",
+   "map_version": null,
+   "pexels_id": 41394236,
+   "pexels_author": "MH Jeong",
+   "category": "어린이용품",
+   "visa": null,
+   "lang": "ko",
+   "slug": "krlaw-292551",
+   "title": "어린이용품 안전 특별법 시행규칙 개정",
+   "site_name": "inhega.co.kr",
+   "generated_at": "2026-12-03T10:03:50.916Z",
+   "version": "1.4"
   }
  }
 }
