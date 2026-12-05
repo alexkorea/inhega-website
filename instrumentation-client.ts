@@ -49,17 +49,22 @@ function init() {
   if (h !== 'inhega.co.kr' && h !== 'www.inhega.co.kr' && !internal) return
 
   const w = window as GaWindow
-  w.dataLayer = w.dataLayer || []
-  w.gtag = function () {
-    // gtag 는 arguments 객체를 그대로 받아야 한다
-    // eslint-disable-next-line prefer-rest-params
-    w.dataLayer!.push(arguments)
+  // GA4-TAG-M4: dataLayer·gtag·js·config(send_page_view:false)·gtag/js 로드는 4개 루트 레이아웃 <head> 표준 태그가 한다.
+  // 혹시 head 태그가 빠진 쪽이면 예전처럼 여기서 만든다(아래 loader 도 그때만).
+  const headTag = typeof w.gtag === 'function'
+  if (!headTag) {
+    w.dataLayer = w.dataLayer || []
+    w.gtag = function () {
+      // gtag 는 arguments 객체를 그대로 받아야 한다
+      // eslint-disable-next-line prefer-rest-params
+      w.dataLayer!.push(arguments)
+    }
+    w.gtag('js', new Date())
   }
-  w.gtag('js', new Date())
-  if (internal) w.gtag('set', { traffic_type: 'internal' })
-  w.gtag('config', GA_ID, { send_page_view: false, ...(internal ? { traffic_type: 'internal', debug_mode: true } : {}) })
+  if (internal) w.gtag!('set', { traffic_type: 'internal' })
+  if (!headTag || internal) w.gtag!('config', GA_ID, { send_page_view: false, ...(internal ? { traffic_type: 'internal', debug_mode: true } : {}) })
   lastHref = location.href
-  w.gtag('set', { page_location: cleanLocation() })
+  w.gtag!('set', { page_location: cleanLocation() })
   pageView(cleanUrl(document.referrer))
 
   // 이동 감지 — Next·gtag 가 나중에 이 함수를 다시 감싸도 이 래퍼는 체인 안에서 그대로 돈다.
@@ -100,6 +105,13 @@ function init() {
     const ric = (window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => void }).requestIdleCallback
     if (ric) ric(load, { timeout: 4000 })
     else setTimeout(load, 2000)
+  }
+  if (headTag) {
+    // head 의 gtag/js 가 이미 실행됐으면(google_tag_manager 생김) 지금, 아니면 그 스크립트 load 때 기록 이벤트 거름을 건다.
+    const tag = document.querySelector<HTMLScriptElement>('script[src*="googletagmanager.com/gtag/js"]')
+    if ((window as Window & { google_tag_manager?: unknown }).google_tag_manager || !tag) dropGtagHistoryEvents()
+    else tag.addEventListener('load', dropGtagHistoryEvents, { once: true })
+    return
   }
   if (document.readyState === 'complete') idle()
   else addEventListener('load', idle)

@@ -12072,6 +12072,42 @@
    "site_name": "inhega.co.kr",
    "generated_at": "2026-12-03T10:03:50.916Z",
    "version": "1.4"
+  },
+  "news/fr-2026-24517": {
+   "hash": "dc3a112d849e8ee7a9d146edc0fcaeaa31c91cd66c902dd5af281e460498c796",
+   "source": "pexels",
+   "seed": 1250696977,
+   "theme": "default",
+   "prompt_subject": "seoul city skyline",
+   "map_version": null,
+   "pexels_id": 41293813,
+   "pexels_author": "MH Jeong",
+   "category": "식품",
+   "visa": null,
+   "lang": "ko",
+   "slug": "fr-2026-24517",
+   "title": "식품 라벨링 규정의 일관된 준수일 설정",
+   "site_name": "inhega.co.kr",
+   "generated_at": "2026-12-05T03:57:00.967Z",
+   "version": "1.4"
+  },
+  "news/krlaw-292295": {
+   "hash": "04393ecab0a7051bdcefda4bf68f66ef964f752996d76b099a0d6476d1907199",
+   "source": "pexels",
+   "seed": 4055764073,
+   "theme": "default",
+   "prompt_subject": "seoul city skyline",
+   "map_version": null,
+   "pexels_id": 41293811,
+   "pexels_author": "MH Jeong",
+   "category": "어린이용품",
+   "visa": null,
+   "lang": "ko",
+   "slug": "krlaw-292295",
+   "title": "어린이용품 안전 특별법 시행령 개정, 2026년 12월 3일부터 시행",
+   "site_name": "inhega.co.kr",
+   "generated_at": "2026-12-05T03:57:01.746Z",
+   "version": "1.4"
   }
  }
 }
